@@ -1,0 +1,6 @@
+aws_region             = "us-east-1"
+lab_role_arn           = "COLE_O_ARN_DA_LABROLE"
+bucket_name            = "mercadofacil-substitua-por-nome-unico"
+project_name           = "mercadofacil"
+glue_worker_type       = "G.1X"
+glue_number_of_workers = 2
